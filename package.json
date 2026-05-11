@@ -1,0 +1,9 @@
+{
+  "name": "tunely-api",
+  "scripts": {
+    "start": "json-server --port 3001 --host 0.0.0.0 db.json"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
